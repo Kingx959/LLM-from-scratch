@@ -10,6 +10,7 @@ dist/
 .env
 venv/
 env/
+llm-mps-env/    # Conda environment folder
 
 # Jupyter Notebook-specific files
 .ipynb_checkpoints/
