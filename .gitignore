@@ -1,0 +1,29 @@
+# Python-specific files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+.Python/
+build/
+dist/
+*.egg-info/
+.env
+venv/
+env/
+
+# Jupyter Notebook-specific files
+.ipynb_checkpoints/
+*.nbdata
+*.ipynb_checkpoints
+
+# Operating System and Editor files
+.DS_Store
+.vscode/
+.idea/
+*~
+*.swp
+.Trash-*
+
+# Logs and temporary files
+*.log
+tmp/

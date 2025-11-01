@@ -1,0 +1,1 @@
+This project follows along with 'Building Large Language Models From Scratch' by Sebastian Raschka, but may also used in the future for general llm practice and research using the Huggingface transformers library.
