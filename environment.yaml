@@ -24,3 +24,7 @@ dependencies:
       - datasets
       - accelerate
       - peft
+      # Apple MLX ecosystem
+      - mlx
+      - mlx-lm
+      - mlx-data
